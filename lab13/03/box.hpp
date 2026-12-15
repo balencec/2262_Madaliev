@@ -21,12 +21,11 @@ float box::volume() {
 }
 
 void box::addr() {
-    std::cout << "Object box addr: " << this << "\n"
-              << "  length: " << &length << "\n"
-              << "  widht:  " << &widht << "\n"
-              << "  height: " << &height << std::endl;
+    std::cout << "this = " << this << ", &length = " << &length
+              << ", &width = " << &widht << ", &height = " << &height << std::endl;
 }
 
 void box::print() {
-    std::cout << "Size: " << length << " x " << widht << " x " << height << std::endl;
+    std::cout << "length = " << length << ", width = " << widht
+              << ", height = " << height << std::endl;
 }

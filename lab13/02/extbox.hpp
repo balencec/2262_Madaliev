@@ -26,10 +26,10 @@ float extbox::volume() {
 
 void extbox::addr() {
     box::addr();
-    std::cout << "  thickness: " << &thickness << std::endl;
+    std::cout << "&thick = " << &thickness << std::endl;
 }
 
 void extbox::print() {
     box::print();
-    std::cout << "Толщина стенок: " << thickness << std::endl;
+    std::cout << "thickness = " << thickness << std::endl;
 }
